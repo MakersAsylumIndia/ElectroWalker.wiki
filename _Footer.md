@@ -37,6 +37,9 @@ CAD Station
 
 
 By the end of Day 2, we had successfully aligned as a complete team, organized our materials, and gained hands-on exposure to advanced tools and digital fabrication techniques. The day marked an important transition from planning to active design and fabrication, setting a strong foundation for the physical development of our final project.
+
+
+
 Day 3
 Day 3 was entirely dedicated to hands-on team work, with a strong focus on assembling, integrating, and testing our project components. Throughout the day, our team worked collaboratively to move from individual parts to a more complete and functional system.
 We began by connecting the wiring for the motors to the motor driver and the ESP32 board. This involved carefully matching the motor terminals to the correct output channels on the motor driver and ensuring that the control pins were correctly connected to the ESP32 according to our code logic. Attention was given to wire placement, secure connections, and avoiding loose or shorted wires.
@@ -45,6 +48,9 @@ In parallel with the electronics work, we also assembled the physical frame of t
 Despite checking the wiring connections and confirming that the code had uploaded correctly, we were unable to identify the cause of the second wheel not spinning by the end of the day. Since both the software upload and visible connections appeared correct, we concluded that further troubleshooting—such as testing individual components or swapping connections—would be required.
 To conclude the day, we completed the daily documentation, recording our progress, observations, and unresolved issues. We collectively decided to investigate and resolve the motor issue the following day, allowing us to approach the problem with a fresh perspective.
 Overall, Day 3 marked significant progress in system integration and physical assembly, while also highlighting the importance of iterative testing and troubleshooting in engineering projects.
+
+
+
 day 4
 Day 4 began with a one-hour introduction that helped clearly frame the objectives and expectations for the project. This session was useful in aligning our understanding of the problem we were trying to solve and the direction our final product needed to take. After this, we spent the rest of the day working in our teams, focusing primarily on the mechanical and electrical assembly of the robot.
 Our main task involved assembling the motors, soldering wires for more secure connections, and integrating jumper wires to connect the motors to the motor driver and microcontroller. This stage made us realise the importance of proper wiring and consistency in hardware components. A major issue we encountered throughout the day was that the motors were not functioning at the same speed. This problem persisted despite multiple checks and adjustments, indicating possible differences in motor quality, uneven power distribution, or minor wiring inefficiencies. This highlighted how even small hardware inconsistencies can significantly affect the performance of a robotic system.
